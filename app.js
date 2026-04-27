@@ -1,7 +1,7 @@
 /* ======================================================
    GLOBAL STATE
    ====================================================== */
-const API_BASE = "https://mps-geismar-backend-hkxb.vercel.app";
+const API_BASE = "https://mps-cmms-playground-backend.vercel.app";
 
 let allWorkOrders = [];
 let postReceiveAction = null;
